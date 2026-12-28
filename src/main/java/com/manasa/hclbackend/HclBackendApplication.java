@@ -1,0 +1,12 @@
+package com.manasa.hclbackend;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class HclBackendApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(HclBackendApplication.class, args);
+    }
+}
